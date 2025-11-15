@@ -1,0 +1,28 @@
+# Algorzen Pulse - Real-Time Trend & Data Monitoring Engine
+# Author: Rishi Singh | Algorzen Research Division © 2025
+
+# Core data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Statistical analysis & forecasting
+statsmodels>=0.14.0
+prophet>=1.1.5
+
+# Report generation
+reportlab>=4.0.0
+Pillow>=10.0.0
+
+# AI integration
+openai>=1.0.0
+
+# Dashboard (optional)
+streamlit>=1.28.0
+
+# Utilities
+python-dotenv>=1.0.0
